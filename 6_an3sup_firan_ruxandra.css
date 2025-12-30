@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+header {
+    padding: 10px 20px;
+    background-color: #222;
+    color: #fff;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+#layout {
+    display: flex;
+    padding: 10px 20px;
+    gap: 15px;
+    align-items: stretch;
+}
+
+#sidebar {
+    flex: 0 0 25%;
+    max-width: 320px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.panel {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.panel h2 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.tool-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tool-group.vertical {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.tool-group label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tool-group button {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #999;
+    background-color: #eee;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.tool-group button.active {
+    background-color: #222;
+    color: #fff;
+}
+
+.tool-group input[type="color"] {
+    width: 48px;
+    height: 28px;
+    border: none;
+    cursor: pointer;
+}
+
+.tool-group input[type="range"] {
+    width: 100%;
+}
+
+#canvas-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+}
+
+#canvas-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#canvas {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: crosshair;
+}
+
+#canvas.select-mode {
+    cursor: default;
+}
+
+.anchor-point {
+    fill: red;
+    stroke: black;
+    stroke-width: 1;
+    cursor: pointer;
+}
+
+.element-selectat {
+    opacity: 0.6;
+}
+
+.coord {
+    font-size: 12px;
+}
+
+#coordonate {
+    margin-bottom: 6px;
+}
+
+#statusSalvare {
+    font-size: 11px;
+    color: #555;
+    margin-top: 4px;
+}
+
+footer {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}

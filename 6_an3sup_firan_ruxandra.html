@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Proiect Multimedia Editor SVG - Firan Ruxandra</title>
+    <link rel="stylesheet" href="6_an3sup_firan_ruxandra.css">
+</head>
+<body>
+    <header>
+        <h1>Proiect Multimedia Editor SVG</h1>
+    </header>
+
+    <main id="layout">
+        <aside id="sidebar">
+            <section class="panel">
+                <h2>Unelte desen</h2>
+                <div class="tool-group">
+                    <button data-tool="selectie">Selectie</button>
+                    <button data-tool="linie">Linie</button>
+                    <button data-tool="dreptunghi">Dreptunghi</button>
+                    <button data-tool="oval">Oval</button>
+                    <button data-tool="desen">Desen</button>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Stil</h2>
+                <div class="tool-group vertical">
+                    <label for="culoareContur">Culoare linie</label>
+                    <input type="color" id="culoareContur" value="#000000">
+
+                    <label for="grosimeContur">Grosime linie</label>
+                    <input type="range" id="grosimeContur" min="1" max="15" value="2">
+
+                    <label for="culoareUmplere">Culoare umplere</label>
+                    <input type="color" id="culoareUmplere" value="#ffffff">
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>Actiuni</h2>
+                <div class="tool-group vertical">
+                    <button id="btnUndo">Undo</button>
+                    <button id="btnSterge">Sterge element</button>
+                    <button id="btnExportPng">Export PNG</button>
+                    <button id="btnSalveazaSvg">Salveaza SVG</button>
+                    <button id="btnImportSvg">Import SVG</button>
+                    <input type="file" id="fileImportSvg" accept=".svg" style="display:none">
+                </div>
+            </section>
+
+            <section class="panel coord">
+                <h2>Info</h2>
+                <div id="coordonate">
+                    X: <span id="coordX">-</span><br>
+                    Y: <span id="coordY">-</span>
+                </div>
+                <div id="statusSalvare">
+                    Salvare automata activata
+                </div>
+            </section>
+        </aside>
+
+        <section id="canvas-wrapper">
+            <div id="canvas-container">
+                <svg id="canvas" width="900" height="550"></svg>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Ruxandra Firan</h3>
+    </footer>
+
+    <script src="6_an3sup_firan_ruxandra.js"></script>
+</body>
+</html>
